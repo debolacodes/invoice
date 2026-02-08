@@ -28,13 +28,11 @@ export default function Login() {
     };
 
     const handleGoogleLogin = async () => {
-        // Implement Google Sign In
         try {
-            // Placeholder for actual google sign in trigger if needed
-            // await signInWithGoogle();
-            Alert.alert("Info", "Google Sign In setup required");
+            await signInWithGoogle();
         } catch (error) {
             console.log(error);
+            Alert.alert("Error", "Google Sign In failed");
         }
     }
 

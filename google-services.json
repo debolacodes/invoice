@@ -12,7 +12,20 @@
                     "package_name": "com.jaji.pos"
                 }
             },
-            "oauth_client": [],
+            "oauth_client": [
+                {
+                    "client_id": "282851016114-i7ln13talrgj01j01ob53oigvs864pnb.apps.googleusercontent.com",
+                    "client_type": 1,
+                    "android_info": {
+                        "package_name": "com.jaji.pos",
+                        "certificate_hash": "bb0a4fea6479b1512a76c6622cd8d6f7c2844f88"
+                    }
+                },
+                {
+                    "client_id": "282851016114-a291p9fa6hb35u301bgiutd8s8gn0q51.apps.googleusercontent.com",
+                    "client_type": 3
+                }
+            ],
             "api_key": [
                 {
                     "current_key": "AIzaSyCcKk2eNrED1wI-qibJIgvwnnSsYbWXlTU"
@@ -20,7 +33,19 @@
             ],
             "services": {
                 "appinvite_service": {
-                    "other_platform_oauth_client": []
+                    "other_platform_oauth_client": [
+                        {
+                            "client_id": "282851016114-a291p9fa6hb35u301bgiutd8s8gn0q51.apps.googleusercontent.com",
+                            "client_type": 3
+                        },
+                        {
+                            "client_id": "282851016114-1arkp9cd25si679h49f783ouae3l1co9.apps.googleusercontent.com",
+                            "client_type": 2,
+                            "ios_info": {
+                                "bundle_id": "com.invoiceapp.ios"
+                            }
+                        }
+                    ]
                 }
             }
         }

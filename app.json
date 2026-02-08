@@ -5,6 +5,12 @@
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
+    "scheme": [
+      "invoiceapp",
+      "com.invoiceapp.ios",
+      "com.jaji.pos",
+      "com.googleusercontent.apps.282851016114-1arkp9cd25si679h49f783ouae3l1co9"
+    ],
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
@@ -14,7 +20,17 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.jaji.pos"
+      "bundleIdentifier": "com.invoiceapp.ios",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "infoPlist": {
+        "CFBundleURLTypes": [
+          {
+            "CFBundleURLSchemes": [
+              "com.googleusercontent.apps.282851016114-1arkp9cd25si679h49f783ouae3l1co9"
+            ]
+          }
+        ]
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -23,7 +39,25 @@
       },
       "package": "com.jaji.pos",
       "googleServicesFile": "./google-services.json",
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "autoVerify": true,
+          "data": [
+            {
+              "scheme": "invoiceapp"
+            },
+            {
+              "scheme": "com.jaji.pos"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -35,7 +69,7 @@
     "extra": {
       "router": {},
       "eas": {
-        "projectId": "0d91bc15-f827-4407-b0ae-023429b95ac4"
+        "projectId": "872854b0-d2c2-4cf2-84fc-64dc84a224e8"
       }
     }
   }
